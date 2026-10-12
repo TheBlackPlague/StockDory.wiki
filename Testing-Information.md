@@ -1,0 +1,1 @@
+All StockDory PRs that may be functionally altering search behavior at any given depth are tested using SPRT tests. 
