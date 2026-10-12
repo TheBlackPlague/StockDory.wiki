@@ -1,0 +1,1 @@
+The StockDory Wiki exists to provide extra information about StockDory's internals, as well as give insights into the R&D the project has done which may be helpful to the greater chess engine development community.
